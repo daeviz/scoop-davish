@@ -1,10 +1,18 @@
 {
-    "version": "1.15.4",
+    "version": "1.16.0",
     "description": "SSH client with an OS-like desktop for managing Linux servers. Needs the WebView2 runtime, which Windows 11 has.",
     "homepage": "https://github.com/2hjaito/davish",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/2hjaito/davish/releases/download/v1.15.4/Davish-v1.15.4-windows-amd64.zip",
-    "hash": "ed46c4b70e7cb92c885eea94fc9b3cc9e8a2836df763ce0bee5e96fd846f2ed8",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/2hjaito/davish/releases/download/v1.16.0/Davish-v1.16.0-windows-amd64.zip",
+            "hash": "80c3e92a58538e89d6392763b09d9f32619f4c56af2d6cb76e02794893c5b64e"
+        },
+        "arm64": {
+            "url": "https://github.com/2hjaito/davish/releases/download/v1.16.0/Davish-v1.16.0-windows-arm64.zip",
+            "hash": "90706b1c101fc283654d2c6c1417ce31e240f012e08df68ce373dd75e36bf9c4"
+        }
+    },
     "bin": "Davish.exe",
     "shortcuts": [
         [
@@ -14,6 +22,13 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/2hjaito/davish/releases/download/v$version/Davish-v$version-windows-amd64.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/2hjaito/davish/releases/download/v$version/Davish-v$version-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/2hjaito/davish/releases/download/v$version/Davish-v$version-windows-arm64.zip"
+            }
+        }
     }
 }
